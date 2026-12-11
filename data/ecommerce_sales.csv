@@ -1,0 +1,43 @@
+order_id,order_date,customer_id,product_id,product_name,category,quantity,unit_price,discount,region,payment_method
+ORD-1001,2026-01-05,CUST-101,PROD-01,Mechanical Keyboard RGB,Electronics,2,125.50,0.10,Europe,CreditCard
+ORD-1002,2026-01-06,CUST-102,PROD-05,Ergonomic Office Chair,Furniture,1,340.00,0.00,North America,PayPal
+,2026-01-07,CUST-103,PROD-02,Wireless Gaming Mouse,Electronics,1,65.00,0.05,Europe,CreditCard
+ORD-1004,2026-01-08,CUST-104,PROD-08,Running Shoes Pro,Sports,3,95.00,0.15,Europe,ApplePay
+ORD-1005,2026-01-09,CUST-101,PROD-03,USB-C Docking Station,Electronics,1,180.00,0.00,Europe,CreditCard
+ORD-1006,2026/01/10,CUST-105,PROD-11,Stainless Steel Water Bottle,Sports,4,22.50,0.00,Asia,DebitCard
+ORD-1007,2026-01-11,CUST-106,PROD-06,Standing Desk Converter,Furniture,2,210.00,0.10,North America,BankTransfer
+ORD-1008,2026-01-12,CUST-107,PROD-09,Functional Programming in Scala,Books,5,48.00,0.20,Europe,CreditCard
+ORD-1009,2026-01-13,CUST-108,PROD-04,Noise Cancelling Headphones,Electronics,-2,299.99,0.05,North America,PayPal
+ORD-1010,2026-01-14,CUST-102,PROD-01,Mechanical Keyboard RGB,Electronics,1,125.50,0.00,North America,PayPal
+ORD-1011,2026-01-15,CUST-109,PROD-12,Organic Cotton Hoodie,Apparel,2,55.00,0.10,Europe,DebitCard
+ORD-1012,2026-01-16,CUST-110,PROD-07,27-inch 4K Monitor,Electronics,two,450.00,0.05,Asia,CreditCard
+ORD-1013,2026-01-17,CUST-104,PROD-10,Domain Modeling Made Functional,Books,3,42.00,0.00,Europe,ApplePay
+ORD-1014,2026-01-18,CUST-111,PROD-14,Smart Fitness Watch,Electronics,2,199.00,0.15,Asia,CreditCard
+ORD-1015,2026-01-19,CUST-112,PROD-05,Ergonomic Office Chair,Furniture,1,-340.00,0.00,Europe,BankTransfer
+ORD-1016,2026-01-20,CUST-113,PROD-15,Winter Running Jacket,Apparel,1,130.00,0.10,North America,CreditCard
+ORD-1017,2026-01-21,CUST-101,PROD-04,Noise Cancelling Headphones,Electronics,1,299.99,0.10,Europe,CreditCard
+ORD-1018,2026-01-22,CUST-114,PROD-02,Wireless Gaming Mouse,Electronics,2,free,0.00,Europe,PayPal
+ORD-1019,2026-01-23,CUST-105,PROD-13,Yoga Mat Eco-Friendly,Sports,3,38.00,0.05,Asia,DebitCard
+ORD-1020,2026-01-24,CUST-115,PROD-07,27-inch 4K Monitor,Electronics,2,450.00,0.10,North America,BankTransfer
+ORD-1021,2026-01-25,CUST-116,PROD-03,USB-C Docking Station,Electronics,1,180.00,1.25,Europe,CreditCard
+ORD-1022,2026-02-01,CUST-108,PROD-09,Functional Programming in Scala,Books,2,48.00,0.00,North America,PayPal
+ORD-1023,2026-02-02,CUST-117,PROD-16,Wooden Bookshelf,Furniture,1,175.00,0.05,Europe,BankTransfer
+ORD-1024,2026-02-03,CUST-118,PROD-08,Running Shoes Pro,Sports
+ORD-1025,2026-02-04,CUST-102,PROD-14,Smart Fitness Watch,Electronics,1,199.00,0.00,North America,PayPal
+ORD-1026,2026-02-05,CUST-119,PROD-12,Organic Cotton Hoodie,Apparel,4,55.00,0.20,Asia,ApplePay
+ORD-1027,2026-02-06,CUST-120,PROD-02,Wireless Gaming Mouse,Electronics,3,65.00,0.00,Europe,Bitcoin
+ORD-1028,2026-02-07,CUST-106,PROD-06,Standing Desk Converter,Furniture,1,210.00,0.00,North America,CreditCard
+ORD-1029,2026-02-08,CUST-111,PROD-01,Mechanical Keyboard RGB,Electronics,2,125.50,0.05,Asia,CreditCard
+ORD-1030,2026-02-09,CUST-121,PROD-17,Merino Wool Sweater,Apparel,0,89.00,0.00,Europe,DebitCard
+ORD-1031,2026-02-10,CUST-104,PROD-15,Winter Running Jacket,Apparel,2,130.00,0.15,Europe,ApplePay
+ORD-1032,2026-02-11,CUST-122,PROD-07,27-inch 4K Monitor,Electronics,1,450.00,0.00,Europe,CreditCard
+ORD-1033,2026-02-30,CUST-123,PROD-10,Domain Modeling Made Functional,Books,1,42.00,0.00,North America,PayPal
+ORD-1034,2026-02-12,CUST-105,PROD-04,Noise Cancelling Headphones,Electronics,2,299.99,0.10,Asia,DebitCard
+ORD-1035,2026-02-13,CUST-124,PROD-08,Running Shoes Pro,Sports,2,95.00,0.00,South America,CreditCard
+ORD-1036,2026-02-14,,PROD-11,Stainless Steel Water Bottle,Sports,5,22.50,0.10,Europe,ApplePay
+ORD-1037,2026-02-15,CUST-107,PROD-16,Wooden Bookshelf,Furniture,2,175.00,0.10,Europe,BankTransfer
+ORD-1038,2026-02-16,CUST-115,PROD-03,USB-C Docking Station,Electronics,3,180.00,0.15,North America,CreditCard
+ORD-1039,2026-02-17,CUST-125,PROD-13,Yoga Mat Eco-Friendly,Sports,2,38.00,0.00,South America,PayPal
+ORD-1040,not-a-date,CUST-126,PROD-05,,Furniture,-1,abc,2.00,Mars,Cash
+ORD-1041,2026-02-18,CUST-101,PROD-07,27-inch 4K Monitor,Electronics,1,450.00,0.05,Europe,CreditCard
+ORD-1042,2026-02-19,CUST-108,PROD-17,Merino Wool Sweater,Apparel,3,89.00,0.10,North America,DebitCard

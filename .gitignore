@@ -1,0 +1,14 @@
+# Scala / sbt build artifacts
+target/
+project/target/
+project/project/
+.bsp/
+.metals/
+.bloop/
+.scala-build/
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
